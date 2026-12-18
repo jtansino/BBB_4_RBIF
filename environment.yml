@@ -4,6 +4,8 @@ channels:
 dependencies:
   -python=3.15
   -pandas
+  -pip
   -pip:
-    - -r requirements.txt
+    -qc-b3db
+    -rdkit
 
