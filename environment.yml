@@ -16,6 +16,7 @@ dependencies:
       - qc-B3DB==1.1.1
       - deepchem==2.5.0
       - torch
+      -tensorflow
       - transformers==5.24.1
       - datasets==5.0.1
       - accelerate
