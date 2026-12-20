@@ -5,7 +5,9 @@ link to colab notebook: https://colab.research.google.com/drive/1X_okMfi2owZLTgg
 
 Executing this pipeline:
 `
+
 %%bash
+
 git clone https://github.com/jtansino/BBB_4_RBIF
 
 cd BBB_4_RBIF
