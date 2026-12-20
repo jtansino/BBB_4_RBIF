@@ -18,6 +18,7 @@ conda activate BBB_4_RBIF
 
 jupyter notebook
 `
+
 A pop-up of Jupyter will commence. Click the checkbox next to BBB_4_RBIF.ipynb and OPEN
 
 At the top menu bar, navigate to 'RUN' and & select 'Run All Cells' to execute. 
