@@ -1,5 +1,7 @@
 # BBB_4_RBIF
-Can a ML model trained on molecular descriptors/SMILES classify compounds as BBB-penetrant v non-penetrant?
+Can a ML model trained on SMILES accurately classify compounds as BBB-penetrant v non-penetrant?
+
+Included in this repository is an environment.yml file, a google colab notebook, and data outputs from an implementation of that notebook. Below are the few lines needed to establish a conda environment through the .yml file and run the colab notebook. Outputs are also available through the colab notebook itself for visual reference.
 
 link to colab notebook: https://colab.research.google.com/drive/1X_okMfi2owZLTgggzTZv69oQfMZl2mLk
 
