@@ -17,6 +17,7 @@ conda env create -f environment.yml
 conda activate BBB_4_RBIF
 
 jupyter notebook
+
 `
 
 A pop-up of Jupyter will commence. Click the checkbox next to BBB_4_RBIF.ipynb and OPEN
